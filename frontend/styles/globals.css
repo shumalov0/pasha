@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next {
+  height: 100%;
+}
+body {
+  background: linear-gradient(180deg, #F4FBF1 0%, #ffffff 60%);
+  color: #0B2A1A;
+}
+
+/* siren pulse */
+@keyframes pulseRing {
+  0% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.55); }
+  70% { box-shadow: 0 0 0 14px rgba(220, 38, 38, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0); }
+}
+.pulse-red { animation: pulseRing 1.4s infinite; }
+
+@keyframes pulseGreen {
+  0% { box-shadow: 0 0 0 0 rgba(126, 217, 87, 0.55); }
+  70% { box-shadow: 0 0 0 12px rgba(126, 217, 87, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(126, 217, 87, 0); }
+}
+.pulse-green { animation: pulseGreen 2s infinite; }
+
+@keyframes slideInRight {
+  from { transform: translateX(120%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+.animate-slide-in { animation: slideInRight 0.4s cubic-bezier(0.22, 0.61, 0.36, 1); }
+
+@keyframes pulseOnce {
+  0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.55); }
+  60% { box-shadow: 0 0 0 16px rgba(245, 158, 11, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+}
+.animate-pulse-once { animation: pulseOnce 1.6s ease-out 1; }
